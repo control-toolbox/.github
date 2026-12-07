@@ -13,7 +13,7 @@ The **control-toolbox** ecosystem brings together <a href="https://julialang.org
   </a>
 </p>
 
-- Complementing it, [OptimalControlProblems.jl](https://github.com/control-toolbox/OptimalControlProblems.jl) offers a curated collection of benchmark optimal control problems formulated with ODEs in Julia. Each problem is available both in the **OptimalControl** DSL and in **JuMP**, with discretised versions ready to be solved using the solver of your choice. This makes the package particularly useful for benchmarking and comparing different solution strategies.  
+- Complementing it, [OptimalControlProblems.jl](https://github.com/control-toolbox/OptimalControlProblems.jl) offers a curated collection of benchmark optimal control problems formulated with ODEs in Julia. Each problem is available in one or more modelings (**OptimalControl**, **JuMP**, **ModelingToolkit**), ready to be solved with the solver of your choice. This makes the package particularly useful for benchmarking and comparing different solution strategies.  
 
 <p align="right">
   <a href="http://control-toolbox.org/OptimalControlProblems.jl">
