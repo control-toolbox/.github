@@ -5,9 +5,11 @@ The **control-toolbox** ecosystem brings together <a href="https://julialang.org
   Julia
 </a> packages for mathematical control and its applications.  
 
-The core package, [OptimalControl.jl](https://github.com/control-toolbox/OptimalControl.jl), provides tools to model and solve optimal control problems defined by ordinary differential equations. It supports both direct and indirect methods, and can run on CPU or GPU.  
+Three packages cover optimal control together: a modeller, a solver and a collection of problems. They complement each other, and each of them can also be used on its own.
 
-Complementing it, [OptimalControlProblems.jl](https://github.com/control-toolbox/OptimalControlProblems.jl) offers a curated collection of benchmark optimal control problems formulated with ordinary differential equations in Julia. Each problem is available in one or more modelings (**OptimalControl**, **JuMP**, **ModelingToolkit**), ready to be solved with the solver of your choice. This makes the package particularly useful for benchmarking and comparing different solution strategies.  
+- [OptimalControlModels.jl](https://github.com/control-toolbox/OptimalControlModels.jl) is a modeller: it describes optimal control problems, quantum control included, with a functional API or an abstract syntax close to the mathematics, for any solver or tool.
+- [OptimalControl.jl](https://github.com/control-toolbox/OptimalControl.jl) is a solver: it solves optimal control problems defined by ordinary differential equations, by direct and indirect methods, on CPU and GPU.
+- [OptimalControlProblems.jl](https://github.com/control-toolbox/OptimalControlProblems.jl) is a collection of optimal control problems, for testing and benchmarking. Each problem is available in one or more modelings (**OptimalControl**, **JuMP**, **ModelingToolkit**), ready to be solved with the solver of your choice.
 
 <!--
 ## 🎉 Version 2.0 is out!
@@ -16,6 +18,14 @@ We're excited to announce the release of **OptimalControl.jl v2.0**, featuring a
 -->
 
 ## Documentation
+
+To describe optimal control problems, whatever the solver, see the documentation of **OptimalControlModels.jl**:
+
+<p align="center">
+  <a href="https://control-toolbox.org/OptimalControlModels.jl">
+    <img src="https://img.shields.io/badge/Documentation-OptimalControlModels.jl-blue" alt="Documentation">
+  </a>
+</p>
 
 To learn how to define and solve optimal control problems in Julia, please refer to the documentation of **OptimalControl.jl**:
 
@@ -73,10 +83,11 @@ pkg> add OptimalControl
 
 ## Main repositories
 
-The control-toolbox [repositories](https://github.com/orgs/control-toolbox/repositories?type=all) include the two root packages:
+The control-toolbox [repositories](https://github.com/orgs/control-toolbox/repositories?type=all) include the three main packages:
 
-* [OptimalControl.jl](https://github.com/control-toolbox/OptimalControl.jl): the main package to model and solve optimal control problems in Julia, both on CPU and GPU.
-* [OptimalControlProblems.jl](https://github.com/control-toolbox/OptimalControlProblems.jl): a collection of optimal control problems with ODE's in Julia.
+* [OptimalControlModels.jl](https://github.com/control-toolbox/OptimalControlModels.jl): a modeller for optimal control problems.
+* [OptimalControl.jl](https://github.com/control-toolbox/OptimalControl.jl): a solver for optimal control problems, by direct and indirect methods, on CPU and GPU.
+* [OptimalControlProblems.jl](https://github.com/control-toolbox/OptimalControlProblems.jl): a collection of optimal control problems.
 
 It includes also more internal packages:
 
@@ -89,6 +100,7 @@ It includes also more internal packages:
 
 | **Package**               | **Version**                                  | **CI Status**                        | **Coverage**                               | **Documentation** |
 :---------------------------|:---------------------------------------------|:-------------------------------------|:-------------------------------------------|:------------------|
+| OptimalControlModels.jl   | [![Version][version-om-img]][version-om-url] | [![CI Status][ci-om-img]][ci-om-url] | [![Covering Status][co-om-img]][co-om-url] | [![Doc stable][doc-om-stable-img]][doc-om-stable-url] [![Doc dev][doc-om-dev-img]][doc-om-dev-url] |
 | OptimalControl.jl         | [![Version][version-oc-img]][version-oc-url] | [![CI Status][ci-oc-img]][ci-oc-url] | [![Covering Status][co-oc-img]][co-oc-url] | [![Doc stable][doc-oc-stable-img]][doc-oc-stable-url] [![Doc dev][doc-oc-dev-img]][doc-oc-dev-url] |
 | OptimalControlProblems.jl | [![Version][version-op-img]][version-op-url] | [![CI Status][ci-op-img]][ci-op-url] | [![Covering Status][co-op-img]][co-op-url] | [![Doc stable][doc-op-stable-img]][doc-op-stable-url] [![Doc dev][doc-op-dev-img]][doc-op-dev-url] |
 | CTBase.jl                 | [![Version][version-ba-img]][version-ba-url] | [![CI Status][ci-ba-img]][ci-ba-url] | [![Covering Status][co-ba-img]][co-ba-url] | [![Doc stable][doc-ba-stable-img]][doc-ba-stable-url] [![Doc dev][doc-ba-dev-img]][doc-ba-dev-url] |
@@ -119,6 +131,17 @@ It includes also more internal packages:
 [doc-op-dev-url]: https://control-toolbox.org/OptimalControlProblems.jl/dev/
 [doc-op-stable-img]: https://img.shields.io/badge/docs-stable-blue.svg
 [doc-op-stable-url]: https://control-toolbox.org/OptimalControlProblems.jl/stable/
+
+[version-om-img]: https://juliahub.com/docs/General/OptimalControlModels/stable/version.svg
+[version-om-url]: https://juliahub.com/ui/Packages/General/OptimalControlModels
+[ci-om-img]: https://github.com/control-toolbox/OptimalControlModels.jl/actions/workflows/CI.yml/badge.svg?branch=main
+[ci-om-url]: https://github.com/control-toolbox/OptimalControlModels.jl/actions/workflows/CI.yml?query=branch%3Amain
+[co-om-img]: https://codecov.io/gh/control-toolbox/OptimalControlModels.jl/branch/main/graph/badge.svg
+[co-om-url]: https://codecov.io/gh/control-toolbox/OptimalControlModels.jl
+[doc-om-dev-img]: https://img.shields.io/badge/docs-dev-8A2BE2.svg
+[doc-om-dev-url]: https://control-toolbox.org/OptimalControlModels.jl/dev/
+[doc-om-stable-img]: https://img.shields.io/badge/docs-stable-blue.svg
+[doc-om-stable-url]: https://control-toolbox.org/OptimalControlModels.jl/stable/
 
 [version-ba-img]: https://juliahub.com/docs/General/CTBase/stable/version.svg
 [version-ba-url]: https://juliahub.com/ui/Packages/General/CTBase
