@@ -1,32 +1,34 @@
 ## About control-toolbox
 
-The **control-toolbox** ecosystem brings together <a href="https://julialang.org" style="display:inline-flex; align-items:center;">
-  <img src="https://raw.githubusercontent.com/JuliaLang/julia-logo-graphics/master/images/julia.ico" width="16em" style="margin-right:0.3em;">
-  Julia
-</a> packages for mathematical control and its applications.  
+The **control-toolbox** ecosystem brings together [Julia](https://julialang.org) packages for mathematical control and its applications.
 
 Three packages cover optimal control together: a modeller, a solver and a collection of problems. They complement each other, and each of them can also be used on its own.
 
-- [OptimalControlModels.jl](https://github.com/control-toolbox/OptimalControlModels.jl) is a modeller: it describes optimal control problems, quantum control included, with a functional API or an abstract syntax close to the mathematics, for any solver or tool.
+<div align="center">
+<table>
+  <tr>
+    <td align="center" valign="top" width="33%">
+      <a href="https://github.com/control-toolbox/OptimalControlModels.jl"><img src="https://raw.githubusercontent.com/control-toolbox/control-toolbox.github.io/packages/assets/img/packages/OptimalControlModels.svg" alt="OptimalControlModels.jl logo" width="120"></a><br>
+      <b><a href="https://github.com/control-toolbox/OptimalControlModels.jl">OptimalControlModels.jl</a></b><br>
+      <em>Modeller</em><br><br>
+      <a href="https://control-toolbox.org/OptimalControlModels.jl/stable/"><img src="https://img.shields.io/badge/docs-stable-blue.svg" alt="Documentation of OptimalControlModels.jl"></a>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <a href="https://github.com/control-toolbox/OptimalControl.jl"><img src="https://raw.githubusercontent.com/control-toolbox/control-toolbox.github.io/packages/assets/img/packages/OptimalControl.svg" alt="OptimalControl.jl logo" width="120"></a><br>
+      <b><a href="https://github.com/control-toolbox/OptimalControl.jl">OptimalControl.jl</a></b><br>
+      <em>Solver</em><br><br>
+      <a href="https://control-toolbox.org/OptimalControl.jl/stable/"><img src="https://img.shields.io/badge/docs-stable-blue.svg" alt="Documentation of OptimalControl.jl"></a>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <a href="https://github.com/control-toolbox/OptimalControlProblems.jl"><img src="https://raw.githubusercontent.com/control-toolbox/control-toolbox.github.io/packages/assets/img/packages/OptimalControlProblems.svg" alt="OptimalControlProblems.jl logo" width="120"></a><br>
+      <b><a href="https://github.com/control-toolbox/OptimalControlProblems.jl">OptimalControlProblems.jl</a></b><br>
+      <em>Collection of problems</em><br><br>
+      <a href="https://control-toolbox.org/OptimalControlProblems.jl/stable/"><img src="https://img.shields.io/badge/docs-stable-blue.svg" alt="Documentation of OptimalControlProblems.jl"></a>
+    </td>
+  </tr>
+</table>
+</div>
 
-<p align="right">
-  <a href="https://control-toolbox.org/OptimalControlModels.jl">
-    <img src="https://img.shields.io/badge/Documentation-OptimalControlModels.jl-blue" alt="Documentation OptimalControlModels.jl">
-  </a>
-</p>
-
-- [OptimalControl.jl](https://github.com/control-toolbox/OptimalControl.jl) is a solver: it solves optimal control problems defined by ordinary differential equations, by direct and indirect methods, on CPU and GPU.
-
-<p align="right">
-  <a href="https://control-toolbox.org/OptimalControl.jl">
-    <img src="https://img.shields.io/badge/Documentation-OptimalControl.jl-blue" alt="Documentation OptimalControl.jl">
-  </a>
-</p>
-
-- [OptimalControlProblems.jl](https://github.com/control-toolbox/OptimalControlProblems.jl) is a collection of optimal control problems, for testing and benchmarking. Each problem is available in one or more modelings (**OptimalControl**, **JuMP**, **ModelingToolkit**), ready to be solved with the solver of your choice.
-
-<p align="right">
-  <a href="https://control-toolbox.org/OptimalControlProblems.jl">
-    <img src="https://img.shields.io/badge/Documentation-OptimalControlProblems.jl-blue" alt="Documentation OptimalControlProblems.jl">
-  </a>
-</p>
+- [OptimalControlModels.jl](https://github.com/control-toolbox/OptimalControlModels.jl) is a **modeller**: it describes optimal control problems, quantum control included, with a functional API or an abstract syntax close to the mathematics, for any solver or tool.
+- [OptimalControl.jl](https://github.com/control-toolbox/OptimalControl.jl) is a **solver**: it solves optimal control problems defined by ordinary differential equations, by direct and indirect methods, on CPU and GPU.
+- [OptimalControlProblems.jl](https://github.com/control-toolbox/OptimalControlProblems.jl) is a **collection of optimal control problems**, for testing and benchmarking. Each problem is available in one or more modelings (**OptimalControl**, **JuMP**, **ModelingToolkit**), ready to be solved with the solver of your choice.
