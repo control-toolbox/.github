@@ -9,42 +9,27 @@ Three packages cover optimal control together: a modeller, a solver and a collec
     <td align="center" valign="top" width="33%">
       <a href="https://github.com/control-toolbox/OptimalControlModels.jl"><img src="https://raw.githubusercontent.com/control-toolbox/control-toolbox.github.io/packages/assets/img/packages/OptimalControlModels.svg" alt="OptimalControlModels.jl logo" width="120"></a><br>
       <b><a href="https://github.com/control-toolbox/OptimalControlModels.jl">OptimalControlModels.jl</a></b><br>
-      <em>Modeller</em>
+      <em>Modeller</em><br><br>
+      <a href="https://control-toolbox.org/OptimalControlModels.jl/stable/"><img src="https://img.shields.io/badge/docs-stable-blue.svg" alt="Documentation of OptimalControlModels.jl"></a>
     </td>
     <td align="center" valign="top" width="33%">
       <a href="https://github.com/control-toolbox/OptimalControl.jl"><img src="https://raw.githubusercontent.com/control-toolbox/control-toolbox.github.io/packages/assets/img/packages/OptimalControl.svg" alt="OptimalControl.jl logo" width="120"></a><br>
       <b><a href="https://github.com/control-toolbox/OptimalControl.jl">OptimalControl.jl</a></b><br>
-      <em>Solver</em>
+      <em>Solver</em><br><br>
+      <a href="https://control-toolbox.org/OptimalControl.jl/stable/"><img src="https://img.shields.io/badge/docs-stable-blue.svg" alt="Documentation of OptimalControl.jl"></a>
     </td>
     <td align="center" valign="top" width="33%">
       <a href="https://github.com/control-toolbox/OptimalControlProblems.jl"><img src="https://raw.githubusercontent.com/control-toolbox/control-toolbox.github.io/packages/assets/img/packages/OptimalControlProblems.svg" alt="OptimalControlProblems.jl logo" width="120"></a><br>
       <b><a href="https://github.com/control-toolbox/OptimalControlProblems.jl">OptimalControlProblems.jl</a></b><br>
-      <em>Collection of problems</em>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" valign="top" width="33%">
-      Describes optimal control problems, quantum control included, with a functional API or an abstract syntax close to the mathematics, for any solver or tool.
-    </td>
-    <td align="center" valign="top" width="33%">
-      Solves optimal control problems defined by ordinary differential equations, by direct and indirect methods, on CPU and GPU.
-    </td>
-    <td align="center" valign="top" width="33%">
-      Optimal control problems for testing and benchmarking, each available in one or more modelings (<b>OptimalControl</b>, <b>JuMP</b>, <b>ModelingToolkit</b>), ready to be solved with the solver of your choice.
-    </td>
-  </tr>
-  <tr>
-    <td align="center" valign="top" width="33%">
-      <a href="https://control-toolbox.org/OptimalControlModels.jl/stable/"><img src="https://img.shields.io/badge/docs-stable-blue.svg" alt="Documentation of OptimalControlModels.jl"></a>
-    </td>
-    <td align="center" valign="top" width="33%">
-      <a href="https://control-toolbox.org/OptimalControl.jl/stable/"><img src="https://img.shields.io/badge/docs-stable-blue.svg" alt="Documentation of OptimalControl.jl"></a>
-    </td>
-    <td align="center" valign="top" width="33%">
+      <em>Collection of problems</em><br><br>
       <a href="https://control-toolbox.org/OptimalControlProblems.jl/stable/"><img src="https://img.shields.io/badge/docs-stable-blue.svg" alt="Documentation of OptimalControlProblems.jl"></a>
     </td>
   </tr>
 </table>
+
+- [OptimalControlModels.jl](https://github.com/control-toolbox/OptimalControlModels.jl) is a **modeller**: it describes optimal control problems, quantum control included, with a functional API or an abstract syntax close to the mathematics, for any solver or tool.
+- [OptimalControl.jl](https://github.com/control-toolbox/OptimalControl.jl) is a **solver**: it solves optimal control problems defined by ordinary differential equations, by direct and indirect methods, on CPU and GPU.
+- [OptimalControlProblems.jl](https://github.com/control-toolbox/OptimalControlProblems.jl) is a **collection of optimal control problems**, for testing and benchmarking. Each problem is available in one or more modelings (**OptimalControl**, **JuMP**, **ModelingToolkit**), ready to be solved with the solver of your choice.
 
 <!--
 ## 🎉 Version 2.0 is out!
