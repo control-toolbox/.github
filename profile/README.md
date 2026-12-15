@@ -9,22 +9,38 @@ Three packages cover optimal control together: a modeller, a solver and a collec
     <td align="center" valign="top" width="33%">
       <a href="https://github.com/control-toolbox/OptimalControlModels.jl"><img src="https://raw.githubusercontent.com/control-toolbox/control-toolbox.github.io/packages/assets/img/packages/OptimalControlModels.svg" alt="OptimalControlModels.jl logo" width="120"></a><br>
       <b><a href="https://github.com/control-toolbox/OptimalControlModels.jl">OptimalControlModels.jl</a></b><br>
-      <em>Modeller</em><br><br>
-      Describes optimal control problems, quantum control included, with a functional API or an abstract syntax close to the mathematics, for any solver or tool.<br><br>
-      <a href="https://control-toolbox.org/OptimalControlModels.jl/stable/"><img src="https://img.shields.io/badge/docs-stable-blue.svg" alt="Documentation of OptimalControlModels.jl"></a>
+      <em>Modeller</em>
     </td>
     <td align="center" valign="top" width="33%">
       <a href="https://github.com/control-toolbox/OptimalControl.jl"><img src="https://raw.githubusercontent.com/control-toolbox/control-toolbox.github.io/packages/assets/img/packages/OptimalControl.svg" alt="OptimalControl.jl logo" width="120"></a><br>
       <b><a href="https://github.com/control-toolbox/OptimalControl.jl">OptimalControl.jl</a></b><br>
-      <em>Solver</em><br><br>
-      Solves optimal control problems defined by ordinary differential equations, by direct and indirect methods, on CPU and GPU.<br><br>
-      <a href="https://control-toolbox.org/OptimalControl.jl/stable/"><img src="https://img.shields.io/badge/docs-stable-blue.svg" alt="Documentation of OptimalControl.jl"></a>
+      <em>Solver</em>
     </td>
     <td align="center" valign="top" width="33%">
       <a href="https://github.com/control-toolbox/OptimalControlProblems.jl"><img src="https://raw.githubusercontent.com/control-toolbox/control-toolbox.github.io/packages/assets/img/packages/OptimalControlProblems.svg" alt="OptimalControlProblems.jl logo" width="120"></a><br>
       <b><a href="https://github.com/control-toolbox/OptimalControlProblems.jl">OptimalControlProblems.jl</a></b><br>
-      <em>Collection of problems</em><br><br>
-      Optimal control problems for testing and benchmarking, each available in one or more modelings (<b>OptimalControl</b>, <b>JuMP</b>, <b>ModelingToolkit</b>), ready to be solved with the solver of your choice.<br><br>
+      <em>Collection of problems</em>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="33%">
+      Describes optimal control problems, quantum control included, with a functional API or an abstract syntax close to the mathematics, for any solver or tool.
+    </td>
+    <td align="center" valign="top" width="33%">
+      Solves optimal control problems defined by ordinary differential equations, by direct and indirect methods, on CPU and GPU.
+    </td>
+    <td align="center" valign="top" width="33%">
+      Optimal control problems for testing and benchmarking, each available in one or more modelings (<b>OptimalControl</b>, <b>JuMP</b>, <b>ModelingToolkit</b>), ready to be solved with the solver of your choice.
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="33%">
+      <a href="https://control-toolbox.org/OptimalControlModels.jl/stable/"><img src="https://img.shields.io/badge/docs-stable-blue.svg" alt="Documentation of OptimalControlModels.jl"></a>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <a href="https://control-toolbox.org/OptimalControl.jl/stable/"><img src="https://img.shields.io/badge/docs-stable-blue.svg" alt="Documentation of OptimalControl.jl"></a>
+    </td>
+    <td align="center" valign="top" width="33%">
       <a href="https://control-toolbox.org/OptimalControlProblems.jl/stable/"><img src="https://img.shields.io/badge/docs-stable-blue.svg" alt="Documentation of OptimalControlProblems.jl"></a>
     </td>
   </tr>
@@ -58,8 +74,6 @@ pkg> add OptimalControl
 ```
 
 The other packages are installed the same way, with `add OptimalControlModels` or `add OptimalControlProblems`.
-
-_This section is inspired by the one of [ADNLPModels.jl](https://github.com/JuliaSmoothOptimizers/ADNLPModels.jl?tab=readme-ov-file#installation)._
 
 > [!TIP]
 > If you are new to Julia, please follow these [guidelines](https://github.com/orgs/control-toolbox/discussions/64).
