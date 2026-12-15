@@ -1,56 +1,48 @@
 # Welcome to control-toolbox!
 
-The **control-toolbox** ecosystem brings together <a href="https://julialang.org" style="display:inline-flex; align-items:center;">
-  <img src="https://raw.githubusercontent.com/JuliaLang/julia-logo-graphics/master/images/julia.ico" width="16em" style="margin-right:0.3em;">
-  Julia
-</a> packages for mathematical control and its applications.  
+The **control-toolbox** ecosystem brings together [Julia](https://julialang.org) packages for mathematical control and its applications.
 
 Three packages cover optimal control together: a modeller, a solver and a collection of problems. They complement each other, and each of them can also be used on its own.
 
-- [OptimalControlModels.jl](https://github.com/control-toolbox/OptimalControlModels.jl) is a modeller: it describes optimal control problems, quantum control included, with a functional API or an abstract syntax close to the mathematics, for any solver or tool.
-- [OptimalControl.jl](https://github.com/control-toolbox/OptimalControl.jl) is a solver: it solves optimal control problems defined by ordinary differential equations, by direct and indirect methods, on CPU and GPU.
-- [OptimalControlProblems.jl](https://github.com/control-toolbox/OptimalControlProblems.jl) is a collection of optimal control problems, for testing and benchmarking. Each problem is available in one or more modelings (**OptimalControl**, **JuMP**, **ModelingToolkit**), ready to be solved with the solver of your choice.
+<table width="100%">
+  <tr>
+    <td align="center" valign="top" width="33%">
+      <a href="https://github.com/control-toolbox/OptimalControlModels.jl"><img src="https://raw.githubusercontent.com/control-toolbox/control-toolbox.github.io/packages/assets/img/packages/OptimalControlModels.svg" alt="OptimalControlModels.jl logo" width="120"></a><br>
+      <b><a href="https://github.com/control-toolbox/OptimalControlModels.jl">OptimalControlModels.jl</a></b><br>
+      <em>Modeller</em><br><br>
+      <a href="https://control-toolbox.org/OptimalControlModels.jl/stable/"><img src="https://img.shields.io/badge/docs-stable-blue.svg" alt="Documentation of OptimalControlModels.jl"></a>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <a href="https://github.com/control-toolbox/OptimalControl.jl"><img src="https://raw.githubusercontent.com/control-toolbox/control-toolbox.github.io/packages/assets/img/packages/OptimalControl.svg" alt="OptimalControl.jl logo" width="120"></a><br>
+      <b><a href="https://github.com/control-toolbox/OptimalControl.jl">OptimalControl.jl</a></b><br>
+      <em>Solver</em><br><br>
+      <a href="https://control-toolbox.org/OptimalControl.jl/stable/"><img src="https://img.shields.io/badge/docs-stable-blue.svg" alt="Documentation of OptimalControl.jl"></a>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <a href="https://github.com/control-toolbox/OptimalControlProblems.jl"><img src="https://raw.githubusercontent.com/control-toolbox/control-toolbox.github.io/packages/assets/img/packages/OptimalControlProblems.svg" alt="OptimalControlProblems.jl logo" width="120"></a><br>
+      <b><a href="https://github.com/control-toolbox/OptimalControlProblems.jl">OptimalControlProblems.jl</a></b><br>
+      <em>Collection of problems</em><br><br>
+      <a href="https://control-toolbox.org/OptimalControlProblems.jl/stable/"><img src="https://img.shields.io/badge/docs-stable-blue.svg" alt="Documentation of OptimalControlProblems.jl"></a>
+    </td>
+  </tr>
+</table>
 
-<!--
-## 🎉 Version 2.0 is out!
-
-We're excited to announce the release of **OptimalControl.jl v2.0**, featuring a completely redesigned architecture for improved performance, flexibility, and extensibility. [Try it now](https://control-toolbox.org/OptimalControl.jl/stable/) and explore the new capabilities!
--->
+- [OptimalControlModels.jl](https://github.com/control-toolbox/OptimalControlModels.jl) is a **modeller**: it describes optimal control problems, quantum control included, with a functional API or an abstract syntax close to the mathematics, for any solver or tool.
+- [OptimalControl.jl](https://github.com/control-toolbox/OptimalControl.jl) is a **solver**: it solves optimal control problems defined by ordinary differential equations, by direct and indirect methods, on CPU and GPU.
+- [OptimalControlProblems.jl](https://github.com/control-toolbox/OptimalControlProblems.jl) is a **collection of optimal control problems**, for testing and benchmarking. Each problem is available in one or more modelings (**OptimalControl**, **JuMP**, **ModelingToolkit**), ready to be solved with the solver of your choice.
 
 ## Documentation
 
-To describe optimal control problems, whatever the solver, see the documentation of **OptimalControlModels.jl**:
+Each package has its own documentation, linked from the cards above. To learn how to define and solve optimal control problems in Julia, start with the documentation of [OptimalControl.jl](https://control-toolbox.org/OptimalControl.jl/stable/), which includes:
 
-<p align="center">
-  <a href="https://control-toolbox.org/OptimalControlModels.jl">
-    <img src="https://img.shields.io/badge/Documentation-OptimalControlModels.jl-blue" alt="Documentation">
-  </a>
-</p>
+- step-by-step examples of optimal control problems;
+- guides on problem definition, solver initialisation, solution plotting, and Hamiltonian flow;
+- tutorials on combining direct and indirect methods, and on working with discretised problems;
+- applications in the calculus of variations, MRI, space mechanics, and more.
 
-To learn how to define and solve optimal control problems in Julia, please refer to the documentation of **OptimalControl.jl**:
+To describe optimal control problems whatever the solver, see the documentation of [OptimalControlModels.jl](https://control-toolbox.org/OptimalControlModels.jl/stable/). For a collection of benchmark problems that you can discretise and solve with the solver of your choice, see the documentation of [OptimalControlProblems.jl](https://control-toolbox.org/OptimalControlProblems.jl/stable/).
 
-<p align="center">
-  <a href="http://control-toolbox.org/OptimalControl.jl">
-    <img src="https://img.shields.io/badge/Documentation-OptimalControl.jl-blue" alt="Documentation">
-  </a>
-</p>
-
-The documentation includes:
-
-- step-by-step examples of optimal control problems;  
-- guides on problem definition, solver initialisation, solution plotting, and Hamiltonian flow;  
-- tutorials on combining direct and indirect methods, and on working with discretised problems;  
-- applications in the calculus of variations, MRI, space mechanics, and more.  
-
-For a collection of benchmark problems that you can discretise and solve with the solver of your choice, see the documentation of **OptimalControlProblems.jl**:
-
-<p align="center">
-  <a href="http://control-toolbox.org/OptimalControlProblems.jl">
-    <img src="https://img.shields.io/badge/Documentation-OptimalControlProblems.jl-blue" alt="Documentation">
-  </a>
-</p>
-
-## Installation [©](https://github.com/JuliaSmoothOptimizers/ADNLPModels.jl?tab=readme-ov-file#installation)
+## Installation
 
 To install **OptimalControl.jl** please <a href="https://docs.julialang.org/en/v1/manual/getting-started/">open
 Julia's interactive session (known as REPL)</a> and press <kbd>]</kbd> key in the REPL to use the package mode, then add the package:
@@ -60,11 +52,13 @@ julia> ]
 pkg> add OptimalControl
 ```
 
+The other packages are installed the same way, with `add OptimalControlModels` or `add OptimalControlProblems`.
+
 > [!TIP]
-> If you are new to Julia, please follow this [guidelines](https://github.com/orgs/control-toolbox/discussions/64).
+> If you are new to Julia, please follow these [guidelines](https://github.com/orgs/control-toolbox/discussions/64).
 
 > [!NOTE]
-> Sometimes the above command can fail due to the default Julia registry ('General') not being installed for some reason.
+> Sometimes the above command can fail due to the default Julia registry ('General') not being installed.
 > You can check that the registry is installed with
 > 
 > ```shell
@@ -83,17 +77,12 @@ pkg> add OptimalControl
 
 ## Main repositories
 
-The control-toolbox [repositories](https://github.com/orgs/control-toolbox/repositories?type=all) include the three main packages:
-
-* [OptimalControlModels.jl](https://github.com/control-toolbox/OptimalControlModels.jl): a modeller for optimal control problems.
-* [OptimalControl.jl](https://github.com/control-toolbox/OptimalControl.jl): a solver for optimal control problems, by direct and indirect methods, on CPU and GPU.
-* [OptimalControlProblems.jl](https://github.com/control-toolbox/OptimalControlProblems.jl): a collection of optimal control problems.
-
-It includes also more internal packages:
+The control-toolbox [repositories](https://github.com/orgs/control-toolbox/repositories?type=all) include the three main packages presented above, and also more internal packages:
 
 * [CTBase.jl](https://github.com/control-toolbox/CTBase.jl): fundamentals of the control-toolbox ecosystem
 * [CTDirect.jl](https://github.com/control-toolbox/CTDirect.jl): direct transcription of an optimal control problem and resolution
 * [CTFlows.jl](https://github.com/control-toolbox/CTFlows.jl): classical flow, Hamiltonian flow, flow from optimal control problem
+* [CTLie.jl](https://github.com/control-toolbox/CTLie.jl): differential geometry for Hamiltonian optimal control (Lie derivatives, Poisson brackets, Hamiltonian lifts)
 * [CTModels.jl](https://github.com/control-toolbox/CTModels.jl): models of optimal control problem, solution
 * [CTParser.jl](https://github.com/control-toolbox/CTParser.jl): parser to define an optimal control problem with an abstract syntax
 * [CTSolvers.jl](https://github.com/control-toolbox/CTSolvers.jl): solvers for the control-toolbox ecosystem
@@ -106,9 +95,52 @@ It includes also more internal packages:
 | CTBase.jl                 | [![Version][version-ba-img]][version-ba-url] | [![CI Status][ci-ba-img]][ci-ba-url] | [![Covering Status][co-ba-img]][co-ba-url] | [![Doc stable][doc-ba-stable-img]][doc-ba-stable-url] [![Doc dev][doc-ba-dev-img]][doc-ba-dev-url] |
 | CTDirect.jl               | [![Version][version-di-img]][version-di-url] | [![CI Status][ci-di-img]][ci-di-url] | [![Covering Status][co-di-img]][co-di-url] | [![Doc stable][doc-di-stable-img]][doc-di-stable-url] [![Doc dev][doc-di-dev-img]][doc-di-dev-url] |
 | CTFlows.jl                | [![Version][version-fl-img]][version-fl-url] | [![CI Status][ci-fl-img]][ci-fl-url] | [![Covering Status][co-fl-img]][co-fl-url] | [![Doc stable][doc-fl-stable-img]][doc-fl-stable-url] [![Doc dev][doc-fl-dev-img]][doc-fl-dev-url] |
+| CTLie.jl                  | [![Version][version-li-img]][version-li-url] | [![CI Status][ci-li-img]][ci-li-url] | [![Covering Status][co-li-img]][co-li-url] | [![Doc stable][doc-li-stable-img]][doc-li-stable-url] [![Doc dev][doc-li-dev-img]][doc-li-dev-url] |
 | CTModels.jl               | [![Version][version-mo-img]][version-mo-url] | [![CI Status][ci-mo-img]][ci-mo-url] | [![Covering Status][co-mo-img]][co-mo-url] | [![Doc stable][doc-mo-stable-img]][doc-mo-stable-url] [![Doc dev][doc-mo-dev-img]][doc-mo-dev-url] |
 | CTParser.jl               | [![Version][version-pa-img]][version-pa-url] | [![CI Status][ci-pa-img]][ci-pa-url] | [![Covering Status][co-pa-img]][co-pa-url] | [![Doc stable][doc-pa-stable-img]][doc-pa-stable-url] [![Doc dev][doc-pa-dev-img]][doc-pa-dev-url] |
 | CTSolvers.jl              | [![Version][version-so-img]][version-so-url] | [![CI Status][ci-so-img]][ci-so-url] | [![Covering Status][co-so-img]][co-so-url] | [![Doc stable][doc-so-stable-img]][doc-so-stable-url] [![Doc dev][doc-so-dev-img]][doc-so-dev-url] |
+
+## Contributing
+
+[issue-url]: https://github.com/issues?q=is%3Aopen%20is%3Aissue%20user%3Acontrol-toolbox%20archived%3Afalse%20-repo%3Acontrol-toolbox%2Fbocop
+[first-good-issue-url]: https://github.com/issues?q=is%3Aopen+is%3Aissue+user%3Acontrol-toolbox+archived%3Afalse+-repo%3Acontrol-toolbox%2Fbocop+label%3A"good+first+issue"
+
+Any contributions are welcome, check out [how to contribute to a Github project](https://docs.github.com/en/get-started/exploring-projects-on-github/contributing-to-a-project). 
+If it is your first contribution, you can also check [this first contribution tutorial](https://github.com/firstcontributions/first-contributions).
+You can find first good issues (if any 🙂) [here][first-good-issue-url] and the list of control-toolbox issues at the [control-toolbox list of issues][issue-url].
+
+For any package, if you think you found a bug or if you have a feature request or suggestion, feel free to open an issue.
+Before opening a pull request, start an issue or a discussion on the topic, please.
+If you want to ask a question, feel free to start a [discussion](https://github.com/orgs/control-toolbox/discussions).
+
+>[!NOTE]
+> If you want to add an application or a package to the control-toolbox ecosystem, please follow this [set up tutorial](https://github.com/orgs/control-toolbox/discussions/65).
+
+## Citing us
+
+If you use one of these packages in your work, please cite it:
+
+- **OptimalControl.jl**: see [how to cite it](https://github.com/control-toolbox/OptimalControl.jl?tab=readme-ov-file#citing-us).
+- **OptimalControlProblems.jl**: see [how to cite it](https://github.com/control-toolbox/OptimalControlProblems.jl?tab=readme-ov-file#citing-us), or use its [Zenodo record](https://doi.org/10.5281/zenodo.17013180).
+
+## Misc
+
+- <picture><source srcset="https://raw.githubusercontent.com/control-toolbox/control-toolbox.github.io/main/assets/img/ct-logo-white.svg" media="(prefers-color-scheme: dark)"><img src="https://raw.githubusercontent.com/control-toolbox/control-toolbox.github.io/main/assets/img/ct-logo.svg" alt="ct logo" width=40></picture> calligraphy by [Alain Hurtig](https://www.alain.les-hurtig.org)
+- [bocop](https://github.com/control-toolbox/bocop): Bocop3, a direct solver for optimal control problem developed in C++
+- [control-toolbox wiki](https://github.com/control-toolbox/control-toolbox.github.io/wiki)
+
+<!-- Badge definitions of the table above -->
+
+[version-om-img]: https://juliahub.com/docs/General/OptimalControlModels/stable/version.svg
+[version-om-url]: https://juliahub.com/ui/Packages/General/OptimalControlModels
+[ci-om-img]: https://github.com/control-toolbox/OptimalControlModels.jl/actions/workflows/CI.yml/badge.svg?branch=main
+[ci-om-url]: https://github.com/control-toolbox/OptimalControlModels.jl/actions/workflows/CI.yml?query=branch%3Amain
+[co-om-img]: https://codecov.io/gh/control-toolbox/OptimalControlModels.jl/branch/main/graph/badge.svg
+[co-om-url]: https://codecov.io/gh/control-toolbox/OptimalControlModels.jl
+[doc-om-dev-img]: https://img.shields.io/badge/docs-dev-8A2BE2.svg
+[doc-om-dev-url]: https://control-toolbox.org/OptimalControlModels.jl/dev/
+[doc-om-stable-img]: https://img.shields.io/badge/docs-stable-blue.svg
+[doc-om-stable-url]: https://control-toolbox.org/OptimalControlModels.jl/stable/
 
 [version-oc-img]: https://juliahub.com/docs/General/OptimalControl/stable/version.svg
 [version-oc-url]: https://juliahub.com/ui/Packages/General/OptimalControl
@@ -131,17 +163,6 @@ It includes also more internal packages:
 [doc-op-dev-url]: https://control-toolbox.org/OptimalControlProblems.jl/dev/
 [doc-op-stable-img]: https://img.shields.io/badge/docs-stable-blue.svg
 [doc-op-stable-url]: https://control-toolbox.org/OptimalControlProblems.jl/stable/
-
-[version-om-img]: https://juliahub.com/docs/General/OptimalControlModels/stable/version.svg
-[version-om-url]: https://juliahub.com/ui/Packages/General/OptimalControlModels
-[ci-om-img]: https://github.com/control-toolbox/OptimalControlModels.jl/actions/workflows/CI.yml/badge.svg?branch=main
-[ci-om-url]: https://github.com/control-toolbox/OptimalControlModels.jl/actions/workflows/CI.yml?query=branch%3Amain
-[co-om-img]: https://codecov.io/gh/control-toolbox/OptimalControlModels.jl/branch/main/graph/badge.svg
-[co-om-url]: https://codecov.io/gh/control-toolbox/OptimalControlModels.jl
-[doc-om-dev-img]: https://img.shields.io/badge/docs-dev-8A2BE2.svg
-[doc-om-dev-url]: https://control-toolbox.org/OptimalControlModels.jl/dev/
-[doc-om-stable-img]: https://img.shields.io/badge/docs-stable-blue.svg
-[doc-om-stable-url]: https://control-toolbox.org/OptimalControlModels.jl/stable/
 
 [version-ba-img]: https://juliahub.com/docs/General/CTBase/stable/version.svg
 [version-ba-url]: https://juliahub.com/ui/Packages/General/CTBase
@@ -176,6 +197,17 @@ It includes also more internal packages:
 [doc-fl-stable-img]: https://img.shields.io/badge/docs-stable-blue.svg
 [doc-fl-stable-url]: https://control-toolbox.org/CTFlows.jl/stable/
 
+[version-li-img]: https://juliahub.com/docs/General/CTLie/stable/version.svg
+[version-li-url]: https://juliahub.com/ui/Packages/General/CTLie
+[ci-li-img]: https://github.com/control-toolbox/CTLie.jl/actions/workflows/CI.yml/badge.svg?branch=main
+[ci-li-url]: https://github.com/control-toolbox/CTLie.jl/actions/workflows/CI.yml?query=branch%3Amain
+[co-li-img]: https://codecov.io/gh/control-toolbox/CTLie.jl/branch/main/graph/badge.svg
+[co-li-url]: https://codecov.io/gh/control-toolbox/CTLie.jl
+[doc-li-dev-img]: https://img.shields.io/badge/docs-dev-8A2BE2.svg
+[doc-li-dev-url]: https://control-toolbox.org/CTLie.jl/dev/
+[doc-li-stable-img]: https://img.shields.io/badge/docs-stable-blue.svg
+[doc-li-stable-url]: https://control-toolbox.org/CTLie.jl/stable/
+
 [version-mo-img]: https://juliahub.com/docs/General/CTModels/stable/version.svg
 [version-mo-url]: https://juliahub.com/ui/Packages/General/CTModels
 [ci-mo-img]: https://github.com/control-toolbox/CTModels.jl/actions/workflows/CI.yml/badge.svg?branch=main
@@ -208,29 +240,3 @@ It includes also more internal packages:
 [doc-so-dev-url]: https://control-toolbox.org/CTSolvers.jl/dev/
 [doc-so-stable-img]: https://img.shields.io/badge/docs-stable-blue.svg
 [doc-so-stable-url]: https://control-toolbox.org/CTSolvers.jl/stable/
-
-## Contributing
-
-[issue-url]: https://github.com/issues?q=is%3Aopen%20is%3Aissue%20user%3Acontrol-toolbox%20archived%3Afalse%20-repo%3Acontrol-toolbox%2Fbocop
-[first-good-issue-url]: https://github.com/issues?q=is%3Aopen+is%3Aissue+user%3Acontrol-toolbox+archived%3Afalse+-repo%3Acontrol-toolbox%2Fbocop+label%3A"good+first+issue"
-
-Any contributions are welcomed, check out [how to contribute to a Github project](https://docs.github.com/en/get-started/exploring-projects-on-github/contributing-to-a-project). 
-If it is your first contribution, you can also check [this first contribution tutorial](https://github.com/firstcontributions/first-contributions).
-You can find first good issues (if any 🙂) [here][first-good-issue-url] and the list of control-toolbox issues at the [control-toolbox list of issues][issue-url].
-
-For any package, if you think you found a bug or if you have a feature request or suggestion, feel free to open an issue.
-Before opening a pull request, start an issue or a discussion on the topic, please.
-If you want to ask a question, feel free to start a [discussion](https://github.com/orgs/control-toolbox/discussions).
-
->[!NOTE]
-> If you want to add an application or a package to the control-toolbox ecosystem, please follow this [set up tutorial](https://github.com/orgs/control-toolbox/discussions/65).
-
-## Citing us
-
-If you use the package OptimalControl.jl in your work, please [cite us](https://github.com/control-toolbox/OptimalControl.jl?tab=readme-ov-file#citing-us).
-
-## Misc
-
-- <picture><source srcset="https://github.com/control-toolbox/control-toolbox.github.io/blob/main/assets/img/ct-logo-white.svg" media="(prefers-color-scheme: dark)"><img src="https://github.com/control-toolbox/control-toolbox.github.io/blob/main/assets/img/ct-logo.svg" alt="ct logo" width=40></picture> calligraphy by [Alain Hurtig](https://www.alain.les-hurtig.org)
-- [bocop](https://github.com/control-toolbox/bocop): Bocop3, a direct solver for optimal control problem developed in `C++`
-- [control-toolbox wiki](https://github.com/control-toolbox/control-toolbox.github.io/wiki)
