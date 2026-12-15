@@ -4,7 +4,7 @@ The **control-toolbox** ecosystem brings together [Julia](https://julialang.org)
 
 Three packages cover optimal control together: a modeller, a solver and a collection of problems. They complement each other, and each of them can also be used on its own.
 
-<table>
+<table width="100%">
   <tr>
     <td align="center" valign="top" width="33%">
       <a href="https://github.com/control-toolbox/OptimalControlModels.jl"><img src="https://raw.githubusercontent.com/control-toolbox/control-toolbox.github.io/packages/assets/img/packages/OptimalControlModels.svg" alt="OptimalControlModels.jl logo" width="120"></a><br>
