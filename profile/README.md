@@ -8,19 +8,19 @@ Three packages cover optimal control together: a modeller, a solver and a collec
 <table>
   <tr>
     <td align="center" valign="top" width="33%">
-      <a href="https://github.com/control-toolbox/OptimalControlModels.jl"><img src="https://raw.githubusercontent.com/control-toolbox/control-toolbox.github.io/main/assets/img/packages/OptimalControlModels.svg" alt="OptimalControlModels.jl logo" width="120"></a><br>
+      <a href="https://github.com/control-toolbox/OptimalControlModels.jl"><img src="https://raw.githubusercontent.com/control-toolbox/control-toolbox.github.io/main/docs/public/assets/img/packages/OptimalControlModels.svg" alt="OptimalControlModels.jl logo" width="120"></a><br>
       <b><a href="https://github.com/control-toolbox/OptimalControlModels.jl">OptimalControlModels.jl</a></b><br>
       <em>Modeller</em><br><br>
       <a href="https://control-toolbox.org/OptimalControlModels.jl/stable/"><img src="https://img.shields.io/badge/docs-stable-blue.svg" alt="Documentation of OptimalControlModels.jl"></a>
     </td>
     <td align="center" valign="top" width="33%">
-      <a href="https://github.com/control-toolbox/OptimalControl.jl"><img src="https://raw.githubusercontent.com/control-toolbox/control-toolbox.github.io/main/assets/img/packages/OptimalControl.svg" alt="OptimalControl.jl logo" width="120"></a><br>
+      <a href="https://github.com/control-toolbox/OptimalControl.jl"><img src="https://raw.githubusercontent.com/control-toolbox/control-toolbox.github.io/main/docs/public/assets/img/packages/OptimalControl.svg" alt="OptimalControl.jl logo" width="120"></a><br>
       <b><a href="https://github.com/control-toolbox/OptimalControl.jl">OptimalControl.jl</a></b><br>
       <em>Solver</em><br><br>
       <a href="https://control-toolbox.org/OptimalControl.jl/stable/"><img src="https://img.shields.io/badge/docs-stable-blue.svg" alt="Documentation of OptimalControl.jl"></a>
     </td>
     <td align="center" valign="top" width="33%">
-      <a href="https://github.com/control-toolbox/OptimalControlProblems.jl"><img src="https://raw.githubusercontent.com/control-toolbox/control-toolbox.github.io/main/assets/img/packages/OptimalControlProblems.svg" alt="OptimalControlProblems.jl logo" width="120"></a><br>
+      <a href="https://github.com/control-toolbox/OptimalControlProblems.jl"><img src="https://raw.githubusercontent.com/control-toolbox/control-toolbox.github.io/main/docs/public/assets/img/packages/OptimalControlProblems.svg" alt="OptimalControlProblems.jl logo" width="120"></a><br>
       <b><a href="https://github.com/control-toolbox/OptimalControlProblems.jl">OptimalControlProblems.jl</a></b><br>
       <em>Collection of problems</em><br><br>
       <a href="https://control-toolbox.org/OptimalControlProblems.jl/stable/"><img src="https://img.shields.io/badge/docs-stable-blue.svg" alt="Documentation of OptimalControlProblems.jl"></a>
@@ -127,7 +127,7 @@ If you use one of these packages in your work, please cite it:
 
 ## Misc
 
-- <picture><source srcset="https://raw.githubusercontent.com/control-toolbox/control-toolbox.github.io/main/assets/img/ct-logo-white.svg" media="(prefers-color-scheme: dark)"><img src="https://raw.githubusercontent.com/control-toolbox/control-toolbox.github.io/main/assets/img/ct-logo.svg" alt="ct logo" width=40></picture> calligraphy by [Alain Hurtig](https://www.alain.les-hurtig.org)
+- <picture><source srcset="https://raw.githubusercontent.com/control-toolbox/control-toolbox.github.io/main/docs/public/assets/img/ct-logo-white.svg" media="(prefers-color-scheme: dark)"><img src="https://raw.githubusercontent.com/control-toolbox/control-toolbox.github.io/main/docs/public/assets/img/ct-logo.svg" alt="ct logo" width=40></picture> calligraphy by [Alain Hurtig](https://www.alain.les-hurtig.org)
 - [bocop](https://github.com/control-toolbox/bocop): Bocop3, a direct solver for optimal control problem developed in C++
 - [control-toolbox wiki](https://github.com/control-toolbox/control-toolbox.github.io/wiki)
 
